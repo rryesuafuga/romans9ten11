@@ -29,14 +29,14 @@ Every day at 03:07 Uganda time (00:07 UTC) a Claude Code routine:
 ## Rolling summary (last 7 days)
 
 <!-- ROLLING_SUMMARY_START -->
-- Election: Gadi Eisenkot holds Herzog's mandate until 6 December, with a possible 14-day extension; his Yashar bloc reached deals with Liberman's Yisrael Beytenu and Golan's Democrats and holds 48 seats, short of 61 (Reuters, Al Jazeera, Times of Israel).
-- Paths to a majority: UTJ's rabbis were reported to back formal talks and Yashar and UTJ to agree draft-law principles, which Yashar called partly inaccurate; Ra'am's Mansour Abbas was reported ready to recognise Hamas as a terror group; Eisenkot accused Likud of stalling while Netanyahu was reported to weigh a rotation offer (Times of Israel, Al Jazeera, i24NEWS).
+- Election: Gadi Eisenkot holds Herzog's mandate until 6 December; his Yashar bloc signed deals with Liberman's Yisrael Beytenu and Golan's Democrats, and on 30 November he rejected Netanyahu's rotation offer, saying Likud's terms left no room for unity, while Likud said he did not want a unity government (Jerusalem Post, Ynetnews, Al Jazeera).
+- Paths to a majority: Eisenkot is courting Bennett's party and United Torah Judaism, with talks on a formula for Haredi military service; Ra'am's Mansour Abbas was reported ready to recognise Hamas as a terror group (Bloomberg, Times of Israel, i24NEWS).
 - Haredi draft: protesters blocked an entrance to Ben-Gurion Airport on 26 November over arrests of yeshiva draft evaders (Times of Israel, Jerusalem Post).
-- Gaza: Israel confirmed strikes that killed two successive Hamas internal security chiefs and economy and education head Khaled Abu Nada; Hamas's al-Hayya said it was consulting factions on a response, and Kushner pressed Netanyahu to advance the US Gaza plan (Jerusalem Post, Ynetnews, Axios).
-- Lebanon and Iran: Israeli strikes continued in southern Lebanon and the Beqaa as President Aoun demanded withdrawal; Arab officials warned of a return to full-scale US–Iran war (Arab American News, The National).
-- Judea and Samaria: after the 22 November settler arson, settlers were reported damaging Palestinian homes in Jaloud in defiance of court orders; the Shin Bet said Jewish participants in attacks had doubled to about 600 (Reuters, Haaretz, Jerusalem Post).
-- Diaspora and safety: Germany arrested two Iraqis over an alleged Iran-linked Cologne synagogue plot; Australia sanctioned two men over the 2024 Iran-linked arson attacks; Scottish Jewish bodies criticised the police response to a protest at Giffnock synagogue; Iraqi Jews sued to reclaim the Tomb of Ezra (Reuters, Al Jazeera, Jewish News, Jerusalem Post).
-_Updated 2026-11-28 from daily briefs 2026-11-22 to 2026-11-28._
+- Gaza: Israel confirmed strikes that killed senior Hamas officials including Khaled Abu Nada, and Hamas consulted factions on a response; on 29 November the security cabinet approved a limited international stabilization force, which Foreign Minister Saar said would include Ugandan and Moroccan troops (Jerusalem Post, Axios, Bloomberg, Daily Monitor).
+- Lebanon: Israeli strikes on Hezbollah sites in the Beqaa continued as President Aoun demanded withdrawal (Arab American News).
+- Judea and Samaria: the Shin Bet said Jewish participants in attacks on Palestinians had doubled to about 600; masked settlers attacked electricity workers on 28 November and nine were arrested (Jerusalem Post, Times of Israel).
+- Diaspora and safety: Australia sanctioned two men over Iran-linked 2024 arson attacks; an AJC survey found nearly two-thirds of French Jews consider leaving France; Czech Jews reported 425 antisemitic incidents in 2025; Scottish Jewish bodies criticised the police response at Giffnock synagogue (Al Jazeera, Jerusalem Post, ABC News, Jewish News).
+_Updated 2026-12-01 from daily briefs 2026-11-25 to 2026-12-01._
 <!-- ROLLING_SUMMARY_END -->
 
 ## Archive
