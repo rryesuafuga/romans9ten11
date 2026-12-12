@@ -29,14 +29,14 @@ Every day at 03:07 Uganda time (00:07 UTC) a Claude Code routine:
 ## Rolling summary (last 7 days)
 
 <!-- ROLLING_SUMMARY_START -->
-- Election: Gadi Eisenkot holds Herzog's mandate until 6 December; his Yashar bloc signed deals with Liberman's Yisrael Beytenu and Golan's Democrats, and on 30 November he rejected Netanyahu's rotation offer, saying Likud's terms left no room for unity, while Likud said he did not want a unity government (Jerusalem Post, Ynetnews, Al Jazeera).
-- Paths to a majority: Eisenkot is courting Bennett's party and United Torah Judaism, with talks on a formula for Haredi military service; Ra'am's Mansour Abbas was reported ready to recognise Hamas as a terror group (Bloomberg, Times of Israel, i24NEWS).
-- Haredi draft: protesters blocked an entrance to Ben-Gurion Airport on 26 November over arrests of yeshiva draft evaders (Times of Israel, Jerusalem Post).
-- Gaza: Israel confirmed strikes that killed senior Hamas officials including Khaled Abu Nada, and Hamas consulted factions on a response; on 29 November the security cabinet approved a limited international stabilization force, which Foreign Minister Saar said would include Ugandan and Moroccan troops (Jerusalem Post, Axios, Bloomberg, Daily Monitor).
-- Lebanon: Israeli strikes on Hezbollah sites in the Beqaa continued as President Aoun demanded withdrawal (Arab American News).
-- Judea and Samaria: the Shin Bet said Jewish participants in attacks on Palestinians had doubled to about 600; masked settlers attacked electricity workers on 28 November and nine were arrested (Jerusalem Post, Times of Israel).
-- Diaspora and safety: Australia sanctioned two men over Iran-linked 2024 arson attacks; an AJC survey found nearly two-thirds of French Jews consider leaving France; Czech Jews reported 425 antisemitic incidents in 2025; Scottish Jewish bodies criticised the police response at Giffnock synagogue (Al Jazeera, Jerusalem Post, ABC News, Jewish News).
-_Updated 2026-12-01 from daily briefs 2026-11-25 to 2026-12-01._
+- New government: the Knesset approved Gadi Eisenkot's minority coalition on 10 December by 58 to 50 with 11 abstentions, ending Netanyahu's premiership after an ultra-Orthodox party joined at the last moment; Netanyahu vowed to topple it and called for protests (CBS News, NBC News, CBC).
+- First steps: Eisenkot's first cabinet meeting on 11 December set up the security cabinet and he pledged to serve all citizens; Avigdor Liberman is defense minister and Alex Kushnir took the immigration, absorption and diaspora portfolio (The Media Line, Times of Israel, eJewishPhilanthropy).
+- Before the vote: late-November coalition talks centred on a Haredi draft formula, Eisenkot's deals with Yisrael Beytenu and the Democrats, and a rejected Likud rotation offer (Jerusalem Post, Times of Israel, Bloomberg).
+- Gaza: Israel signed the Status of Forces Agreement for the International Stabilization Force, which it says will first include Ugandan and Moroccan troops, with no deployment date; Al Jazeera reported deadly strikes in Gaza as the new government took office (JNS, Defense Post, Al Jazeera).
+- Lebanon: Hezbollah supporters clashed with security forces in Beirut on the eleventh day of protests, and President Aoun warned of a threat to civil peace (Middle East Monitor).
+- Judea and Samaria: settlers set fire to churches and a monastery near Ramallah early in December; US ambassador Huckabee criticised the response, and on 11 December Liberman restored administrative detention for violent settlers (JTA, ABC News, Haaretz).
+- Diaspora and safety: a wave of Hanukkah menorah vandalism hit Berlin, Antwerp, Brooklyn and Irvine, with arrests in Antwerp and New York; an AJC survey found nearly two-thirds of French Jews consider leaving France (Jerusalem Post, Combat Antisemitism Movement).
+_Updated 2026-12-12 from daily briefs 2026-11-24 to 2026-12-12._
 <!-- ROLLING_SUMMARY_END -->
 
 ## Archive
