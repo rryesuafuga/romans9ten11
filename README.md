@@ -29,14 +29,14 @@ Every day at 03:07 Uganda time (00:07 UTC) a Claude Code routine:
 ## Rolling summary (last 7 days)
 
 <!-- ROLLING_SUMMARY_START -->
-- New government: the Knesset approved Gadi Eisenkot's minority coalition on 10 December by 58 to 50 with 11 abstentions, ending Netanyahu's premiership after an ultra-Orthodox party joined at the last moment; Netanyahu vowed to topple it and called for protests (CBS News, NBC News, CBC).
-- First steps: Eisenkot's first cabinet meeting on 11 December set up the security cabinet and he pledged to serve all citizens; Avigdor Liberman is defense minister and Alex Kushnir took the immigration, absorption and diaspora portfolio (The Media Line, Times of Israel, eJewishPhilanthropy).
-- Before the vote: late-November coalition talks centred on a Haredi draft formula, Eisenkot's deals with Yisrael Beytenu and the Democrats, and a rejected Likud rotation offer (Jerusalem Post, Times of Israel, Bloomberg).
-- Gaza: Israel signed the Status of Forces Agreement for the International Stabilization Force, which it says will first include Ugandan and Moroccan troops, with no deployment date; Al Jazeera reported deadly strikes in Gaza as the new government took office (JNS, Defense Post, Al Jazeera).
-- Lebanon: Hezbollah supporters clashed with security forces in Beirut on the eleventh day of protests, and President Aoun warned of a threat to civil peace (Middle East Monitor).
-- Judea and Samaria: settlers set fire to churches and a monastery near Ramallah early in December; US ambassador Huckabee criticised the response, and on 11 December Liberman restored administrative detention for violent settlers (JTA, ABC News, Haaretz).
-- Diaspora and safety: a wave of Hanukkah menorah vandalism hit Berlin, Antwerp, Brooklyn and Irvine, with arrests in Antwerp and New York; an AJC survey found nearly two-thirds of French Jews consider leaving France (Jerusalem Post, Combat Antisemitism Movement).
-_Updated 2026-12-12 from daily briefs 2026-11-24 to 2026-12-12._
+- New government: the Knesset approved Gadi Eisenkot's minority coalition on 10 December by 58 to 50 with 11 abstentions, ending Netanyahu's premiership; Avigdor Liberman is defense minister, Yair Lapid foreign minister and Alex Kushnir minister for immigration, absorption and diaspora (CBS News, NBC News, Times of Israel, eJewishPhilanthropy).
+- October 7 inquiry: Eisenkot told the Supreme Court president the cabinet will approve a state commission of inquiry on 15 December, meeting a 14-day coalition pledge; the mandate is reported as not yet final (Times of Israel, Haaretz).
+- Opposition and protests: rival rallies for and against the government took place in Tel Aviv on 12 December; a protest Netanyahu had encouraged turned into a riot that wounded five police officers, and he then vowed to oppose the government without violence (Al Jazeera, Times of Israel).
+- Foreign policy: Lapid committed to the Trump Gaza plan, said a Palestinian state is not feasible in the coming years, and hopes to restore ties with Spain and Ireland; the EU and UK signalled a reset (Times of Israel, Il Sole 24 Ore).
+- Gaza: deadly strikes continued, and Israel signed the agreement for the International Stabilization Force, which it says will first include Ugandan and Moroccan troops, with no confirmed deployment date (Times of Israel, JNS, Defense Post).
+- Judea and Samaria: after settler arson at churches near Ramallah early in December, Liberman restored administrative detention for violent settlers and Lapid called them "terrorists" (JTA, Haaretz, Al Jazeera).
+- Diaspora and safety: Hanukkah menorahs were vandalised in Berlin, Antwerp, Brooklyn and Irvine, and a man was charged with arson over a fire at a Jewish-owned restaurant in St. Petersburg, Florida, with no motive established (Jerusalem Post, Fox 13).
+_Updated 2026-12-14 from daily briefs 2026-11-25 to 2026-12-14._
 <!-- ROLLING_SUMMARY_END -->
 
 ## Archive
