@@ -30,13 +30,13 @@ Every day at 03:07 Uganda time (00:07 UTC) a Claude Code routine:
 
 <!-- ROLLING_SUMMARY_START -->
 - New government: the Knesset approved Gadi Eisenkot's minority coalition on 10 December by 58 to 50 with 11 abstentions, ending Netanyahu's premiership; Avigdor Liberman is defense minister, Yair Lapid foreign minister and Alex Kushnir minister for immigration, absorption and diaspora (CBS News, NBC News, Times of Israel, eJewishPhilanthropy).
-- October 7 inquiry: Eisenkot told the Supreme Court president the cabinet will approve a state commission of inquiry on 15 December, meeting a 14-day coalition pledge; the mandate is reported as not yet final (Times of Israel, Haaretz).
+- October 7 inquiry: on 14 December the cabinet unanimously approved a state commission of inquiry, to be staffed by the Supreme Court president and reported to cover about a decade before the attack; Eisenkot met victims' families, some of whom objected (Times of Israel, Haaretz, Jewish Chronicle).
 - Opposition and protests: rival rallies for and against the government took place in Tel Aviv on 12 December; a protest Netanyahu had encouraged turned into a riot that wounded five police officers, and he then vowed to oppose the government without violence (Al Jazeera, Times of Israel).
-- Foreign policy: Lapid committed to the Trump Gaza plan, said a Palestinian state is not feasible in the coming years, and hopes to restore ties with Spain and Ireland; the EU and UK signalled a reset (Times of Israel, Il Sole 24 Ore).
-- Gaza: deadly strikes continued, and Israel signed the agreement for the International Stabilization Force, which it says will first include Ugandan and Moroccan troops, with no confirmed deployment date (Times of Israel, JNS, Defense Post).
+- Foreign policy: Lapid committed to the Trump Gaza plan, said a Palestinian state is not feasible in the coming years, and spoke with his Jordanian counterpart as both sides explore better ties; the EU and UK signalled a reset, and the US is reported to be building ties with Liberman (Times of Israel, Il Sole 24 Ore).
+- Gaza: deadly strikes continued, which the IDF says targeted Hamas operatives, and Israel signed the agreement for the International Stabilization Force, which it says will first include Ugandan and Moroccan troops, with no confirmed deployment date (Times of Israel, JNS, Defense Post).
 - Judea and Samaria: after settler arson at churches near Ramallah early in December, Liberman restored administrative detention for violent settlers and Lapid called them "terrorists" (JTA, Haaretz, Al Jazeera).
-- Diaspora and safety: Hanukkah menorahs were vandalised in Berlin, Antwerp, Brooklyn and Irvine, and a man was charged with arson over a fire at a Jewish-owned restaurant in St. Petersburg, Florida, with no motive established (Jerusalem Post, Fox 13).
-_Updated 2026-12-14 from daily briefs 2026-11-25 to 2026-12-14._
+- Diaspora and safety: Australia marked one year since the Bondi Beach Hanukkah attack that killed 15; menorahs were vandalised in Berlin, Antwerp, Irvine and several times in New York, and a man was charged with arson over a fire at a Jewish-owned restaurant in St. Petersburg, Florida, with no motive established (ABC News, Jerusalem Post, ABC7, Fox 13).
+_Updated 2026-12-15 from daily briefs 2026-11-26 to 2026-12-15._
 <!-- ROLLING_SUMMARY_END -->
 
 ## Archive
