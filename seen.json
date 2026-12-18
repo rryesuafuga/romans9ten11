@@ -1,7 +1,126 @@
 {
  "version": 1,
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "items": [
+  {
+   "url": "https://timesofisrael.com/liveblog_entry/police-reportedly-readying-for-widespread-protests-tonight",
+   "title": "At least 25 arrested as right-wing rioters block roads, attack reporters at nationwide protests",
+   "title_key": "cafd53415b88ed76",
+   "source": "",
+   "first_seen": "2026-12-18"
+  },
+  {
+   "url": "https://timesofisrael.com/liveblog_entry/freed-hostage-ram-braslavski-says-hes-leaving-israel-forever-due-to-civil-war",
+   "title": "Freed hostage Rom Braslavski says he's leaving Israel 'forever' due to 'civil war'",
+   "title_key": "5a80316bbab6335b",
+   "source": "",
+   "first_seen": "2026-12-18"
+  },
+  {
+   "url": "https://timesofisrael.com/liveblog_entry/eisenkot-speaks-with-leaders-of-italy-ukraine-greece-cyprus-agrees-to-meet-zelensky-soon",
+   "title": "Eisenkot speaks with leaders of Italy, Ukraine, Greece and Cyprus, agrees to meet Zelensky soon",
+   "title_key": "6cad42824492290b",
+   "source": "",
+   "first_seen": "2026-12-18"
+  },
+  {
+   "url": "https://timesofisrael.com/liveblog_entry/eisenkot-meets-with-visiting-us-centcom-chief-in-jerusalem",
+   "title": "Eisenkot meets visiting US CENTCOM chief in Jerusalem",
+   "title_key": "8bbf1528fe5ad43e",
+   "source": "",
+   "first_seen": "2026-12-18"
+  },
+  {
+   "url": "https://timesofisrael.com/liveblog-december-17-2026",
+   "title": "At least 25 arrested as right-wing rioters block roads, attack reporters at nationwide protests",
+   "title_key": "cafd53415b88ed76",
+   "source": "",
+   "first_seen": "2026-12-18"
+  },
+  {
+   "url": "https://timesofisrael.com/liberman-orders-demolition-of-some-west-bank-outposts-seeks-list-of-violent-settlers",
+   "title": "Liberman orders demolition of some West Bank outposts and seeks list of violent settlers",
+   "title_key": "8bae1e3592c83fb2",
+   "source": "",
+   "first_seen": "2026-12-18"
+  },
+  {
+   "url": "https://timesofisrael.com/eisenkot-to-meet-trump-at-mar-a-lago-on-tuesday-in-whirlwind-visit",
+   "title": "Eisenkot to meet Trump at Mar-a-Lago on Tuesday in 'whirlwind' visit",
+   "title_key": "b4662cc8971b3ef9",
+   "source": "",
+   "first_seen": "2026-12-18"
+  },
+  {
+   "url": "https://thenightly.com.au/politics/australian-politics-updates-royal-commission-into-anti-semitism-and-cohesion-to-be-handed-down-c-23315389",
+   "title": "Australia's antisemitism royal commission delivers final report with 74 recommendations",
+   "title_key": "fade76ddc0f2e08a",
+   "source": "",
+   "first_seen": "2026-12-18"
+  },
+  {
+   "url": "https://thenationalnews.com/news/mena/2026/12/17/syria-golan-un",
+   "title": "Syria and Israel caught between confrontation and co-operation on the Golan Heights",
+   "title_key": "c7bd31d40408ffef",
+   "source": "",
+   "first_seen": "2026-12-18"
+  },
+  {
+   "url": "https://thejournal.ie/israeli-strikes-in-gaza-kill-seven-people-7257612-Dec2026",
+   "title": "HRW says Israeli forces have killed and wounded children near Gaza's Yellow Line",
+   "title_key": "b7e25cc3dcf58da7",
+   "source": "",
+   "first_seen": "2026-12-18"
+  },
+  {
+   "url": "https://sbs.com.au/news/live-blog/antisemitism-royal-commission-report-live-updates/xzo7mvyoc",
+   "title": "Australia's antisemitism royal commission delivers final report with 74 recommendations",
+   "title_key": "fade76ddc0f2e08a",
+   "source": "",
+   "first_seen": "2026-12-18"
+  },
+  {
+   "url": "https://jpost.com/israel-news/politics-and-diplomacy/2026-12-17/live-updates-918476",
+   "title": "At least 25 arrested as right-wing rioters block roads, attack reporters at nationwide protests",
+   "title_key": "cafd53415b88ed76",
+   "source": "",
+   "first_seen": "2026-12-18"
+  },
+  {
+   "url": "https://jns.org/analysis/is-israel-falling-behind-in-the-race-for-africa",
+   "title": "Is Israel falling behind in the race for Africa?",
+   "title_key": "f296493cb5136e24",
+   "source": "",
+   "first_seen": "2026-12-18"
+  },
+  {
+   "url": "https://hrw.org/news/2026/12/17/gaza-israeli-forces-kill-wound-children",
+   "title": "HRW says Israeli forces have killed and wounded children near Gaza's Yellow Line",
+   "title_key": "b7e25cc3dcf58da7",
+   "source": "",
+   "first_seen": "2026-12-18"
+  },
+  {
+   "url": "https://fdd.org/overnight-brief/december-17-2026",
+   "title": "Liberia considers joining Gaza stabilization force",
+   "title_key": "c7a53d37504dc32b",
+   "source": "",
+   "first_seen": "2026-12-18"
+  },
+  {
+   "url": "https://cp24.com/news/world/2026/12/17/israel-advances-approval-for-more-settler-homes-in-the-west-bank-and-other-mideast-news",
+   "title": "Liberman orders demolition of some West Bank outposts and seeks list of violent settlers",
+   "title_key": "8bae1e3592c83fb2",
+   "source": "",
+   "first_seen": "2026-12-18"
+  },
+  {
+   "url": "https://abc.net.au/news/2026-12-18/royal-commission-report-released-live/107514996",
+   "title": "Australia's antisemitism royal commission delivers final report with 74 recommendations",
+   "title_key": "fade76ddc0f2e08a",
+   "source": "",
+   "first_seen": "2026-12-18"
+  },
   {
    "url": "https://ynetnews.com/business/article/h1kmid6lxg",
    "title": "Israel looks to Africa for new economic opportunities",
@@ -2381,55 +2500,6 @@
    "title_key": "a5112709951c3579",
    "source": "",
    "first_seen": "2026-10-19"
-  },
-  {
-   "url": "https://timesofisrael.com/israeli-emissaries-abroad-end-voting-with-turnout-17-percentage-points-higher-than-2022",
-   "title": "Voting at Israel's missions abroad ends with higher turnout",
-   "title_key": "4efd1dc1a9d21670",
-   "source": "",
-   "first_seen": "2026-10-18"
-  },
-  {
-   "url": "https://timesofisrael.com/idf-chief-warns-of-potential-for-escalation-across-all-fronts-decries-settler-violence",
-   "title": "IDF chief warns of 'potential for escalation' across all fronts, decries settler violence",
-   "title_key": "96c625ee600b82d9",
-   "source": "",
-   "first_seen": "2026-10-18"
-  },
-  {
-   "url": "https://timesofisrael.com/amid-outrage-netanyahu-claims-no-compelling-evidence-settlers-attacked-european-diplomats",
-   "title": "Netanyahu's office urges waiting for facts on the attack on diplomats",
-   "title_key": "6188c5a7293b005f",
-   "source": "",
-   "first_seen": "2026-10-18"
-  },
-  {
-   "url": "https://jta.org/2026/10/14/ny/they-want-jewish-life-without-zionism-now-theyre-building-the-institutions-to-match",
-   "title": "Non-Zionist Jewish institutions grow in the US",
-   "title_key": "113a60073781566f",
-   "source": "",
-   "first_seen": "2026-10-18"
-  },
-  {
-   "url": "https://jpost.com/israel-news/defense-news/article-911973",
-   "title": "Masked settlers allegedly attack European diplomats and Palestinians near Ramallah",
-   "title_key": "96758799b9df61b6",
-   "source": "",
-   "first_seen": "2026-10-18"
-  },
-  {
-   "url": "https://jpost.com/israel-election-2026/article-911622",
-   "title": "Israel election poll: Eisenkot leads Netanyahu, but no clear path to a majority",
-   "title_key": "8bba042b4ea0bd83",
-   "source": "",
-   "first_seen": "2026-10-18"
-  },
-  {
-   "url": "https://forward.com/fast-forward/855722/bennett-lapid-israel-diaspora-ties-election",
-   "title": "Bennett and Lapid pledge to strengthen Israel-diaspora ties",
-   "title_key": "aff21eb35a647032",
-   "source": "",
-   "first_seen": "2026-10-18"
   }
  ]
 }
