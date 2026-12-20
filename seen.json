@@ -1,7 +1,119 @@
 {
  "version": 1,
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "items": [
+  {
+   "url": "https://ynetnews.com/opinions-analysis/article/hj8mfy7zmg",
+   "title": "Trump and Eisenkot to meet Tuesday at Mar-a-Lago",
+   "title_key": "80231832cbe20928",
+   "source": "",
+   "first_seen": "2026-12-20"
+  },
+  {
+   "url": "https://ynetnews.com/opinions-analysis/article/bkkggt7b7g",
+   "title": "Trump and Eisenkot to meet Tuesday at Mar-a-Lago",
+   "title_key": "80231832cbe20928",
+   "source": "",
+   "first_seen": "2026-12-20"
+  },
+  {
+   "url": "https://timesofisrael.com/liveblog_entry/two-said-killed-by-idf-in-central-gazas-maghazi-no-immediate-comment-from-idf",
+   "title": "Two said killed by IDF in central Gaza's Maghazi; no immediate comment from IDF",
+   "title_key": "27f3d4ecebf491a3",
+   "source": "",
+   "first_seen": "2026-12-20"
+  },
+  {
+   "url": "https://timesofisrael.com/liveblog_entry/trump-administration-said-advancing-7b-arms-package-for-israel-senior-congressional-dems-object",
+   "title": "Trump administration said advancing $7B arms package for Israel; senior congressional Dems object",
+   "title_key": "b2b0441e11a7903d",
+   "source": "",
+   "first_seen": "2026-12-20"
+  },
+  {
+   "url": "https://timesofisrael.com/liveblog_entry/netanyahu-condemns-unprecedented-police-violence-against-demonstrators-urges-non-violent-opposition",
+   "title": "Benjamin Netanyahu vows to fight Gadi Eisenkot government everywhere in live Kaplan address",
+   "title_key": "0485853542d3f30f",
+   "source": "",
+   "first_seen": "2026-12-20"
+  },
+  {
+   "url": "https://timesofisrael.com/liveblog_entry/idf-says-two-hezbollah-operatives-killed-in-yesterdays-strike-in-southern-lebanon",
+   "title": "IDF says it killed two Hezbollah members in drone strike in south Lebanon",
+   "title_key": "8e1b09f35edb9fab",
+   "source": "",
+   "first_seen": "2026-12-20"
+  },
+  {
+   "url": "https://timesofisrael.com/liveblog_entry/i24news-team-pepper-sprayed-by-rioters-at-anti-government-protest-in-tel-aviv-taken-to-hospital",
+   "title": "i24News team sprayed with gas by rioters at anti-government protest in Tel Aviv, taken to hospital",
+   "title_key": "80e25d1b963357c0",
+   "source": "",
+   "first_seen": "2026-12-20"
+  },
+  {
+   "url": "https://timesofisrael.com/liveblog-december-19-2026",
+   "title": "34 people, 9 of them police officers, taken to hospital for injuries at anti-government riot in Tel Aviv",
+   "title_key": "540b03288307e315",
+   "source": "",
+   "first_seen": "2026-12-20"
+  },
+  {
+   "url": "https://news4jax.com/news/2026/12/19/thousands-are-expected-in-israels-biggest-protest-yet-since-eisenkot-took-office",
+   "title": "Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office",
+   "title_key": "3fce6e2a4a0eaf1a",
+   "source": "",
+   "first_seen": "2026-12-20"
+  },
+  {
+   "url": "https://jpost.com/israel-news/politics-and-diplomacy/article-918709",
+   "title": "Benjamin Netanyahu vows to fight Gadi Eisenkot government everywhere in live Kaplan address",
+   "title_key": "0485853542d3f30f",
+   "source": "",
+   "first_seen": "2026-12-20"
+  },
+  {
+   "url": "https://jpost.com/israel-news/defense-news/article-918681",
+   "title": "PM Gadi Eisenkot vows long-term IDF deployment until Gaza is demilitarized",
+   "title_key": "ff43cc7d24624251",
+   "source": "",
+   "first_seen": "2026-12-20"
+  },
+  {
+   "url": "https://jpost.com/israel-news/article-918691",
+   "title": "Gadi Eisenkot backs pullout in return for Hezbollah disarmament, Lebanese paper says",
+   "title_key": "c07e75c97f328360",
+   "source": "",
+   "first_seen": "2026-12-20"
+  },
+  {
+   "url": "https://iol.co.za/thepost/opinion/2026-12-19-words-are-cheap-sa-professor-condemns-attacks-on-palestinian-churches-and-mosques",
+   "title": "'Words are cheap': SA professor condemns attacks on Palestinian churches and mosques",
+   "title_key": "088c2f78d7bb3864",
+   "source": "",
+   "first_seen": "2026-12-20"
+  },
+  {
+   "url": "https://haaretz.com/middle-east-news/lebanonnews/2026-12-19/ty-article/.premium/idf-says-it-killed-two-hezbollah-members-in-south-lebanon-drone-strike/000001a2-8e63-d329-a1a6-bfeba0290000",
+   "title": "IDF says it killed two Hezbollah members in drone strike in south Lebanon",
+   "title_key": "8e1b09f35edb9fab",
+   "source": "",
+   "first_seen": "2026-12-20"
+  },
+  {
+   "url": "https://haaretz.com/israel-news/2026-12-19/ty-article-live/.premium/netanyahu-expected-to-address-thousands-at-right-wing-rally-against-eisenkot/000001a2-8f17-deb3-adbe-cfd79e080000",
+   "title": "Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office",
+   "title_key": "3fce6e2a4a0eaf1a",
+   "source": "",
+   "first_seen": "2026-12-20"
+  },
+  {
+   "url": "https://allafrica.com/stories/202612140132.html",
+   "title": "Uganda named in Gaza stabilisation force planning",
+   "title_key": "8ee91612315acee3",
+   "source": "",
+   "first_seen": "2026-12-20"
+  },
   {
    "url": "https://upi.com/Top_News/World-News/2026/12/18/lebanon-UN-secruity-council-OKs-troop-withdrawal/8781797624049",
    "title": "UN Security Council backs phased UNIFIL exit from Lebanon",
@@ -2528,48 +2640,6 @@
    "title_key": "50bd3125e1020527",
    "source": "",
    "first_seen": "2026-10-21"
-  },
-  {
-   "url": "https://npr.org/2026/10/19/nx-s1-6007373/israeli-settlers-target-european-diplomats-in-west-bank-attacks",
-   "title": "Settlers target European diplomats in West Bank attacks",
-   "title_key": "d2916f8cb5161575",
-   "source": "",
-   "first_seen": "2026-10-20"
-  },
-  {
-   "url": "https://jta.org/2026/10/18/ideas/report-israeli-policies-erode-diaspora-jews-security-and-influence",
-   "title": "Israeli think tank says Israeli policies are making life harder for Jews abroad",
-   "title_key": "dabb86d16e2a232a",
-   "source": "",
-   "first_seen": "2026-10-20"
-  },
-  {
-   "url": "https://jta.org/2026/10/18/global/a-synagogue-and-jewish-owned-shops-damaged-in-french-riots",
-   "title": "Synagogue and Jewish-owned shops damaged in French riots",
-   "title_key": "2a92df2ed720271b",
-   "source": "",
-   "first_seen": "2026-10-20"
-  },
-  {
-   "url": "https://jpost.com/israel-news/politics-and-diplomacy/article-912217",
-   "title": "Hegseth meets Netanyahu in unannounced visit eight days before the election",
-   "title_key": "f738ee87579db401",
-   "source": "",
-   "first_seen": "2026-10-20"
-  },
-  {
-   "url": "https://fdd.org/overnight-brief/october-19-2026",
-   "title": "Israeli strikes kill Hamas commander and two operatives in Gaza; ceasefire violations alleged",
-   "title_key": "c83e1f91739efdcd",
-   "source": "",
-   "first_seen": "2026-10-20"
-  },
-  {
-   "url": "https://cbsnews.com/news/us-israel-west-bank-settler-violence-palestinians-arrests",
-   "title": "Israel arrests 10 over settler attacks on Palestinians, a US journalist and European diplomats",
-   "title_key": "4ba169a3a5ea9689",
-   "source": "",
-   "first_seen": "2026-10-20"
   }
  ]
 }
