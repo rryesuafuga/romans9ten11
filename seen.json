@@ -1,7 +1,133 @@
 {
  "version": 1,
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "items": [
+  {
+   "url": "https://yahoo.com/news/world/articles/hamas-accuses-eisenkot-blatant-disregard-130017759.html",
+   "title": "Israeli forces kill 11 as Hamas accuses Eisenkot of 'blatant disregard' for Gaza ceasefire",
+   "title_key": "2f533c9b77194b47",
+   "source": "",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "url": "https://usnews.com/news/world/articles/2026-12-16/liberia-considers-joining-stabilization-force-for-gaza-after-delegation-visits-israel",
+   "title": "Liberia considers joining stabilization force for Gaza after delegation visits Israel",
+   "title_key": "e9b3107749f648b1",
+   "source": "",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "url": "https://timesofisrael.com/three-members-of-gaza-family-said-killed-in-idf-strike-targeting-hamas-operative",
+   "title": "Israeli forces kill 11 as Hamas accuses Eisenkot of 'blatant disregard' for Gaza ceasefire",
+   "title_key": "2f533c9b77194b47",
+   "source": "",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "url": "https://timesofisrael.com/settlers-raid-northern-west-bank-village-torch-home-5-palestinian-said-injured",
+   "title": "Settlers raid northern West Bank village, torch home; 5 Palestinians said injured",
+   "title_key": "8bdefb575de9076f",
+   "source": "",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "url": "https://timesofisrael.com/liveblog_entry/watchdog-calls-on-ag-prosecutors-to-open-criminal-probe-into-netanyahu-for-incitement-to-violence-sedition",
+   "title": "Watchdog calls on AG, prosecutors to open criminal probe into Netanyahu for incitement to violence, sedition",
+   "title_key": "1e741c9d983fdc9c",
+   "source": "",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "url": "https://timesofisrael.com/liveblog_entry/several-wounded-by-gunfire-near-hezbollah-rally-in-beirut-say-officials",
+   "title": "Several wounded by gunfire near Hezbollah rally in Beirut, say officials",
+   "title_key": "095eb8cf559084d4",
+   "source": "",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "url": "https://timesofisrael.com/liveblog_entry/jordan-hangs-nine-convicted-of-terrorism-offenses",
+   "title": "Jordan hangs nine convicted of terrorism offenses",
+   "title_key": "f56f2989d30cf800",
+   "source": "",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "url": "https://timesofisrael.com/liveblog_entry/government-details-role-of-panel-set-to-devise-haredi-draft-exemptions-and-enforcement-mechanisms",
+   "title": "Cabinet unanimously approves framework for Haredi draft exemptions",
+   "title_key": "d055e41d1410bcea",
+   "source": "",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "url": "https://timesofisrael.com/liveblog_entry/eisenkot-meets-with-herzog-to-discuss-us-trip-ahead-of-his-departure",
+   "title": "Eisenkot meets with Herzog to discuss US trip ahead of his departure",
+   "title_key": "239513d08fbfd346",
+   "source": "",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "url": "https://timesofisrael.com/liveblog-december-20-2026",
+   "title": "Avigdor Liberman gives Hamas three months to disarm in meeting with Board of Peace envoy",
+   "title_key": "506702f175308789",
+   "source": "",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "url": "https://middleeasteye.net/news/jewish-settlers-wound-five-palestinians-including-11-year-old-boy-latest-west-bank-attack",
+   "title": "Settlers raid northern West Bank village, torch home; 5 Palestinians said injured",
+   "title_key": "8bdefb575de9076f",
+   "source": "",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "url": "https://jpost.com/israel-news/article-918819",
+   "title": "Avigdor Liberman gives Hamas three months to disarm in meeting with Board of Peace envoy",
+   "title_key": "506702f175308789",
+   "source": "",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "url": "https://jpost.com/diaspora/article-918764",
+   "title": "Norwegian Jews report workplace antisemitism, but 46 unions log no complaints",
+   "title_key": "34b5429b523ec4a9",
+   "source": "",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "url": "https://israelrealtime.substack.com/p/cabinet-advances-haredi-draft-exemptions",
+   "title": "Cabinet unanimously approves framework for Haredi draft exemptions",
+   "title_key": "d055e41d1410bcea",
+   "source": "",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "url": "https://israelhayom.com/2026/12/20/trump-eisenkot-meeting-mar-a-lago-iran-saudi-gaza",
+   "title": "Why did Trump want Eisenkot at Mar-a-Lago before January?",
+   "title_key": "b8e1d1eb1f6f7b80",
+   "source": "",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "url": "https://i24news.tv/en/news/israel/politics/artc-at-least-45-arrested-and-dozens-of-police-officers-injured-during-right-wing-protests-in-tel-aviv-live-blog",
+   "title": "Police have arrested 150 in anti-Eisenkot protests, including 63 minors",
+   "title_key": "d2ea0c551528acab",
+   "source": "",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "url": "https://haaretz.com/israel-news/israel-politics/2026-12-20/ty-article/.premium/150-israelis-have-been-arrested-in-anti-eisenkot-protests-including-63-minors/000001a2-9436-d92c-a9e3-deb7b93d0000",
+   "title": "Police have arrested 150 in anti-Eisenkot protests, including 63 minors",
+   "title_key": "d2ea0c551528acab",
+   "source": "",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "url": "https://arabnews.com/middle-east/liberia-considers-joining-stabilization-force-for-gaza-after-delegation-visits-israel-3016688",
+   "title": "Liberia considers joining stabilization force for Gaza after delegation visits Israel",
+   "title_key": "e9b3107749f648b1",
+   "source": "",
+   "first_seen": "2026-12-21"
+  },
   {
    "url": "https://ynetnews.com/opinions-analysis/article/hj8mfy7zmg",
    "title": "Trump and Eisenkot to meet Tuesday at Mar-a-Lago",
@@ -2605,41 +2731,6 @@
    "title_key": "96b6e7239370962d",
    "source": "",
    "first_seen": "2026-10-22"
-  },
-  {
-   "url": "https://timesofisrael.com/liveblog-october-20-2026",
-   "title": "IDF chief marks first officers from the Hasmonean Brigade for Haredi soldiers",
-   "title_key": "6ba0d17b3f765bcb",
-   "source": "",
-   "first_seen": "2026-10-21"
-  },
-  {
-   "url": "https://dropsitenews.com/p/sudan-drone-strikes-oil-hormuz--iran-yemen-mahmoud-khalil-scotus",
-   "title": "Israel to gradually resume commercial goods entering Gaza",
-   "title_key": "cb36e9141bbcce78",
-   "source": "",
-   "first_seen": "2026-10-21"
-  },
-  {
-   "url": "https://aljazeera.com/news/2026/10/20/israels-elections-2026-explained-in-maps-and-charts",
-   "title": "Polls show neither bloc near a Knesset majority six days before the vote",
-   "title_key": "3df53adf5c633832",
-   "source": "",
-   "first_seen": "2026-10-21"
-  },
-  {
-   "url": "https://aljazeera.com/news/2026/10/17/several-palestinians-injured-detained-in-ongoing-west-bank-pogrom",
-   "title": "Heads of Holy Land churches condemn the Taybeh attack",
-   "title_key": "21a4e3a3a6049356",
-   "source": "",
-   "first_seen": "2026-10-21"
-  },
-  {
-   "url": "https://24newshd.tv/20-Oct-2026/west-bank-verge-explosion-senior-palestinian-official",
-   "title": "Palestinian official warns settler attacks could cause an \"explosion\" in the West Bank",
-   "title_key": "50bd3125e1020527",
-   "source": "",
-   "first_seen": "2026-10-21"
   }
  ]
 }
