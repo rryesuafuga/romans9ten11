@@ -1,7 +1,133 @@
 {
  "version": 1,
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "items": [
+  {
+   "url": "https://yahoo.com/news/world/articles/israeli-strikes-gaza-kills-least-105731368.html",
+   "title": "Israeli strikes on Gaza kills at least 7, including a woman and child",
+   "title_key": "27a5be312e562825",
+   "source": "",
+   "first_seen": "2026-12-23"
+  },
+  {
+   "url": "https://vinnews.com/2026/12/22/idf-and-isa-strike-two-hamas-weapons-manufacturing-sites-in-gaza-strip",
+   "title": "IDF and ISA strike two Hamas weapons manufacturing sites in Gaza Strip",
+   "title_key": "b8529b36438eba6e",
+   "source": "",
+   "first_seen": "2026-12-23"
+  },
+  {
+   "url": "https://upi.com/Top_News/World-News/2026/12/22/Israel-mounts-deadly-strikes/3201797931346",
+   "title": "Israeli strikes on Gaza kills at least 7, including a woman and child",
+   "title_key": "27a5be312e562825",
+   "source": "",
+   "first_seen": "2026-12-23"
+  },
+  {
+   "url": "https://timesofisrael.com/liveblog_entry/reports-three-killed-in-idf-strike-in-gaza-city",
+   "title": "IDF confirms strike on terrorist in Gaza City",
+   "title_key": "cbcbf03293e8943a",
+   "source": "",
+   "first_seen": "2026-12-23"
+  },
+  {
+   "url": "https://timesofisrael.com/liveblog_entry/knesset-defense-panel-chair-says-hell-hold-a-hearing-on-netanyahus-alleged-iran-strike-order-urges-end-to-public-comments",
+   "title": "Eisenkot: Netanyahu didn't inform me of Iran attack plans during handover",
+   "title_key": "f21e11a6dbd10295",
+   "source": "",
+   "first_seen": "2026-12-23"
+  },
+  {
+   "url": "https://timesofisrael.com/liveblog_entry/eisenkot-to-gift-trump-olive-tree-crafted-from-hamas-rockets-atop-rock-from-gaza",
+   "title": "Eisenkot to gift Trump olive tree crafted from Hamas rockets atop rock from Gaza",
+   "title_key": "128c917f02bb2311",
+   "source": "",
+   "first_seen": "2026-12-23"
+  },
+  {
+   "url": "https://timesofisrael.com/liveblog_entry/eisenkot-netanyahu-didnt-inform-me-of-iran-attack-plans-during-handover",
+   "title": "Eisenkot: Netanyahu didn't inform me of Iran attack plans during handover",
+   "title_key": "f21e11a6dbd10295",
+   "source": "",
+   "first_seen": "2026-12-23"
+  },
+  {
+   "url": "https://timesofisrael.com/liveblog_entry/cogat-commander-meets-with-jerusalem-church-leaders-to-coordinate-christmas-preparations",
+   "title": "COGAT commander meets with Jerusalem church leaders to coordinate Christmas preparations",
+   "title_key": "cedb460fc9f914bd",
+   "source": "",
+   "first_seen": "2026-12-23"
+  },
+  {
+   "url": "https://timesofisrael.com/liveblog-december-22-2026",
+   "title": "Trump hails 'great general' Eisenkot, says no immediate plan to attack Iran; PM silent after short statement",
+   "title_key": "0fcc27546f5744f5",
+   "source": "",
+   "first_seen": "2026-12-23"
+  },
+  {
+   "url": "https://semafor.com/article/12/22/2026/eisenkot-heads-to-high-stakes-trump-meeting",
+   "title": "Trump hails 'great general' Eisenkot, says no immediate plan to attack Iran; PM silent after short statement",
+   "title_key": "0fcc27546f5744f5",
+   "source": "",
+   "first_seen": "2026-12-23"
+  },
+  {
+   "url": "https://phys.org/news/2026-12-jewish-identity-antisemitism.html",
+   "title": "Jewish identity crisis poses greater threat to Diaspora communities than antisemitism, report warns",
+   "title_key": "b027a34a002a8d5d",
+   "source": "",
+   "first_seen": "2026-12-23"
+  },
+  {
+   "url": "https://pbs.org/newshour/world/trump-says-he-and-israeli-opposition-leader-eisenkot-are-on-same-wavelength-on-iran",
+   "title": "Trump hails 'great general' Eisenkot, says no immediate plan to attack Iran; PM silent after short statement",
+   "title_key": "0fcc27546f5744f5",
+   "source": "",
+   "first_seen": "2026-12-23"
+  },
+  {
+   "url": "https://local10.com/news/world/2026/12/22/eisenkot-brings-trump-symbolic-gifts-from-israel",
+   "title": "Eisenkot to gift Trump olive tree crafted from Hamas rockets atop rock from Gaza",
+   "title_key": "128c917f02bb2311",
+   "source": "",
+   "first_seen": "2026-12-23"
+  },
+  {
+   "url": "https://jpost.com/diaspora/antisemitism/article-918997",
+   "title": "Jewish identity crisis poses greater threat to Diaspora communities than antisemitism, report warns",
+   "title_key": "b027a34a002a8d5d",
+   "source": "",
+   "first_seen": "2026-12-23"
+  },
+  {
+   "url": "https://jns.org/news/israel-news/idf-confirms-strike-on-terrorist-in-gaza-city",
+   "title": "IDF confirms strike on terrorist in Gaza City",
+   "title_key": "cbcbf03293e8943a",
+   "source": "",
+   "first_seen": "2026-12-23"
+  },
+  {
+   "url": "https://havanatimes.org/news/international-news-briefs-for-tuesday-december-22-2026",
+   "title": "International News Briefs for Tuesday, December 22, 2026",
+   "title_key": "89e110af7f7fc519",
+   "source": "",
+   "first_seen": "2026-12-23"
+  },
+  {
+   "url": "https://cbsnews.com/news/gadi-eisenkot-president-trump-iran-regime-change-funding-first-meeting",
+   "title": "Israeli leader to pivot away from Iran regime change strategy in first meeting with Trump, official says",
+   "title_key": "44bd7dfb3053a488",
+   "source": "",
+   "first_seen": "2026-12-23"
+  },
+  {
+   "url": "https://abc.net.au/news/2026-12-22/shoebridge-defends-social-media-post-jewish-security-funding/107527478",
+   "title": "Greens leader defends 'malicious and wrong' social media post on Jewish security funding",
+   "title_key": "ffe2ce491e7d436d",
+   "source": "",
+   "first_seen": "2026-12-23"
+  },
   {
    "url": "https://ynetnews.com/article/s1yq644z7l",
    "title": "Matan Kahana addresses Knesset after hours under siege in Bnei Dekalim",
@@ -2752,41 +2878,6 @@
    "title_key": "cb39724103f08aae",
    "source": "",
    "first_seen": "2026-10-24"
-  },
-  {
-   "url": "https://timesofisrael.com/liveblog-october-22-2026",
-   "title": "Israel moves to deport 11 foreign activists over an uncoordinated olive harvest",
-   "title_key": "acc81c2a017cfb7e",
-   "source": "",
-   "first_seen": "2026-10-23"
-  },
-  {
-   "url": "https://jpost.com/israel-election-2026/article-912624",
-   "title": "Ahmad Tibi outlines a plan to oust Netanyahu if neither bloc forms a majority",
-   "title_key": "f3ee36bda79eff79",
-   "source": "",
-   "first_seen": "2026-10-23"
-  },
-  {
-   "url": "https://jns.org/news/israel-news/blue-and-white-partys-benny-gantz-quits-knesset-race",
-   "title": "Benny Gantz's Blue and White drops out of the Knesset race",
-   "title_key": "f11b3c7528f386d6",
-   "source": "",
-   "first_seen": "2026-10-23"
-  },
-  {
-   "url": "https://haaretz.com/israel-news/elections/2026-10-22/ty-article-live/democrats-party-activists-attacked-may-your-entire-family-burn/000001a1-6192-da49-abe9-6ffa72520000",
-   "title": "Father of a slain hostage reported assaulted at a Netanyahu campaign stop",
-   "title_key": "4655a88ccc1e0ceb",
-   "source": "",
-   "first_seen": "2026-10-23"
-  },
-  {
-   "url": "https://aljazeera.com/news/2026/10/22/israel-frees-suspects-in-two-settler-attacks-as-west-bank-pogroms-intensify",
-   "title": "Court orders release of nine of ten settler suspects in attacks on a photojournalist and diplomats",
-   "title_key": "83e3ee7bfc7ddce2",
-   "source": "",
-   "first_seen": "2026-10-23"
   }
  ]
 }
