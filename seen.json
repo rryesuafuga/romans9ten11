@@ -1,7 +1,105 @@
 {
  "version": 1,
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "items": [
+  {
+   "url": "https://timesofisrael.com/two-arrested-on-suspicion-of-settler-violence-cars-torched-in-west-bank-village",
+   "title": "Two arrested on suspicion of settler violence; cars torched in West Bank village",
+   "title_key": "6178a62df496d30c",
+   "source": "",
+   "first_seen": "2026-12-26"
+  },
+  {
+   "url": "https://timesofisrael.com/liveblog_entry/report-shin-bet-to-help-counter-anti-arab-incitement-after-initially-refraining-because-of-link-to-protests",
+   "title": "Shin Bet to help counter anti-Arab incitement, after initially refraining because of link to protests",
+   "title_key": "44d36f902f090dda",
+   "source": "",
+   "first_seen": "2026-12-26"
+  },
+  {
+   "url": "https://timesofisrael.com/liveblog_entry/oy-to-the-world-tweet-that-provoked-ire-online-disappears-from-israels-official-x-account",
+   "title": "'Oy to the world' tweet that provoked ire online disappears from Israel's official X account",
+   "title_key": "2f3a63a38068f881",
+   "source": "",
+   "first_seen": "2026-12-26"
+  },
+  {
+   "url": "https://timesofisrael.com/liveblog_entry/liberman-asks-ag-to-launch-potential-criminal-probe-of-netanyahus-last-minute-iran-attack-order",
+   "title": "Liberman asks AG to launch potential criminal probe of Netanyahu's last-minute Iran attack order",
+   "title_key": "cc016d5bc34bdeb0",
+   "source": "",
+   "first_seen": "2026-12-26"
+  },
+  {
+   "url": "https://timesofisrael.com/liveblog_entry/idf-rocket-and-explosive-manufacturing-sites-weapons-depot-destroyed-in-gaza-yesterday",
+   "title": "IDF: Rocket and explosive manufacturing sites, weapons depot destroyed in Gaza yesterday",
+   "title_key": "5be9fe3c1d542856",
+   "source": "",
+   "first_seen": "2026-12-26"
+  },
+  {
+   "url": "https://timesofisrael.com/liveblog-december-25-2026",
+   "title": "Shin Bet to help counter anti-Arab incitement, after initially refraining because of link to protests",
+   "title_key": "44d36f902f090dda",
+   "source": "",
+   "first_seen": "2026-12-26"
+  },
+  {
+   "url": "https://jpost.com/diaspora/article-919343",
+   "title": "From the Knicks' NBA title to Mamdani's City Hall: What Jewish New York gained and lost in 2026",
+   "title_key": "cffc7f61ba7e0993",
+   "source": "",
+   "first_seen": "2026-12-26"
+  },
+  {
+   "url": "https://jpost.com/diaspora/article-919286",
+   "title": "A safe haven in Central America: Inside Panama City's thriving Jewish community",
+   "title_key": "2c4bbe2b7cc03729",
+   "source": "",
+   "first_seen": "2026-12-26"
+  },
+  {
+   "url": "https://jpost.com/diaspora/article-919193",
+   "title": "Zaporizhzhia Jews prepare emergency evacuation to Dnipro amid Russian strikes",
+   "title_key": "9e50606c55443c1e",
+   "source": "",
+   "first_seen": "2026-12-26"
+  },
+  {
+   "url": "https://jpost.com/diaspora/antisemitism/article-919307",
+   "title": "Jewish groups urge Canada to extradite man convicted in deadly 1980 Paris synagogue bombing",
+   "title_key": "4385f33aa307dea7",
+   "source": "",
+   "first_seen": "2026-12-26"
+  },
+  {
+   "url": "https://jns.org/news/israel-news/greek-orthodox-patriarchate-tells-jns-it-welcomes-eased-christmas-access-to-jerusalem",
+   "title": "Greek Orthodox Patriarchate tells JNS it welcomes eased Christmas access to Jerusalem",
+   "title_key": "908747abe8b859c5",
+   "source": "",
+   "first_seen": "2026-12-26"
+  },
+  {
+   "url": "https://haaretz.com/israel-news/israel-politics/2026-12-25/ty-article/.premium/lieberman-asks-attorney-general-to-probe-netanyahu-over-iran-attack-plan/000001a2-ae1a-d289-adf2-ef5b261d0000",
+   "title": "Liberman asks AG to launch potential criminal probe of Netanyahu's last-minute Iran attack order",
+   "title_key": "cc016d5bc34bdeb0",
+   "source": "",
+   "first_seen": "2026-12-26"
+  },
+  {
+   "url": "https://haaretz.com/israel-news/israel-politics/2026-12-25/ty-article/.premium/eisenkot-israel-u-s-to-establish-forum-to-discuss-long-term-iran-war-goals/000001a2-adc6-df37-aff6-bff6a8910000",
+   "title": "Eisenkot: Israel, U.S. to establish forum to discuss long-term Iran war goals",
+   "title_key": "8111ca4bf53b092e",
+   "source": "",
+   "first_seen": "2026-12-26"
+  },
+  {
+   "url": "https://charter97.org/en/news/2026/12/25/710050",
+   "title": "Zaporizhzhia Jews prepare emergency evacuation to Dnipro amid Russian strikes",
+   "title_key": "9e50606c55443c1e",
+   "source": "",
+   "first_seen": "2026-12-26"
+  },
   {
    "url": "https://timesofisrael.com/liveblog_entry/settlers-set-fire-near-palestinian-home-hours-after-idf-commander-admits-to-failure-in-high-court-on-w-bank-violence",
    "title": "IDF West Bank commander says he's 'ashamed' over failure to stop settler violence",
@@ -3018,41 +3116,6 @@
    "title_key": "db2773a254fa4c81",
    "source": "",
    "first_seen": "2026-10-27"
-  },
-  {
-   "url": "https://timesofisrael.com/liveblog-october-25-2026",
-   "title": "IDF says Gaza City strike was diverted to avoid bystanders; three reported killed",
-   "title_key": "9f60148b822d30ba",
-   "source": "",
-   "first_seen": "2026-10-26"
-  },
-  {
-   "url": "https://rte.ie/news/world/2026/1023/1596560-israel-west-ban-gaza",
-   "title": "Israel demolishes homes in West Bank after fatal attack",
-   "title_key": "4adfaadd91b758a8",
-   "source": "",
-   "first_seen": "2026-10-26"
-  },
-  {
-   "url": "https://organiser.org/2026/10/25/420617/bharat/kochi-synagogue-arson-accused-names-vikram-as-handler-boss-link-pakistani-angle-and-anti-semitism-under-probe",
-   "title": "Police in Kochi, India, probe possible antisemitic motive in synagogue arson case",
-   "title_key": "4c12948a8ef569a7",
-   "source": "",
-   "first_seen": "2026-10-26"
-  },
-  {
-   "url": "https://jpost.com/israel-election-2026/article-912743",
-   "title": "Israel prepares to vote on 27 October with neither bloc near a majority",
-   "title_key": "5a3593039736d179",
-   "source": "",
-   "first_seen": "2026-10-26"
-  },
-  {
-   "url": "https://haaretz.com/israel-news/elections/2026-10-25/ty-article-live/idf-announces-general-closure-for-west-bank-palestinians-on-election-day/000001a1-70f7-d34e-a1b9-feffa6f20002",
-   "title": "IDF announces general closure for West Bank Palestinians on election day",
-   "title_key": "ce602aaa1679f5c2",
-   "source": "",
-   "first_seen": "2026-10-26"
   }
  ]
 }
