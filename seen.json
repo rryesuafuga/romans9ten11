@@ -1,7 +1,154 @@
 {
  "version": 1,
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "items": [
+  {
+   "url": "https://washingtonpost.com/world/2026/12/27/eisenkot-vows-firm-hand-after-violent-anti-government-protest",
+   "title": "Israel's Eisenkot vows 'firm hand' after violent anti-government protests",
+   "title_key": "d8ca0ab5edbf1c16",
+   "source": "",
+   "first_seen": "2026-12-28"
+  },
+  {
+   "url": "https://timesofisrael.com/liveblog_entry/trump-hails-israels-assassination-of-hezbollah-no-2-says-he-asked-eisenkot-to-normalize-syria-ties",
+   "title": "Trump praises Israel's killing of Hezbollah No. 2, says US was informed ahead of time",
+   "title_key": "c1daf4691f731b2f",
+   "source": "",
+   "first_seen": "2026-12-28"
+  },
+  {
+   "url": "https://timesofisrael.com/liveblog_entry/eisenkot-vows-tough-stance-and-comprehensive-response-against-violent-rioters",
+   "title": "Israel's Eisenkot vows 'firm hand' after violent anti-government protests",
+   "title_key": "d8ca0ab5edbf1c16",
+   "source": "",
+   "first_seen": "2026-12-28"
+  },
+  {
+   "url": "https://timesofisrael.com/liveblog_entry/cabinet-extends-reservist-call-up-order-until-february-pm-this-is-last-time-ill-approve-it-this-way",
+   "title": "Cabinet extends reservist call-up order until February; PM: This is last time I'll approve it this way",
+   "title_key": "f44e5269f24ab955",
+   "source": "",
+   "first_seen": "2026-12-28"
+  },
+  {
+   "url": "https://timesofisrael.com/liveblog_entry/at-national-security-council-meeting-eisenkot-orders-team-of-ministers-to-tackle-violence-and-incitement",
+   "title": "At National Security Council meeting, Eisenkot orders team of ministers to tackle violence and incitement",
+   "title_key": "6b3872e9f168dda0",
+   "source": "",
+   "first_seen": "2026-12-28"
+  },
+  {
+   "url": "https://timesofisrael.com/liveblog-december-27-2026",
+   "title": "Trump praises Israel's killing of Hezbollah No. 2, says US was informed ahead of time",
+   "title_key": "c1daf4691f731b2f",
+   "source": "",
+   "first_seen": "2026-12-28"
+  },
+  {
+   "url": "https://timesofisrael.com/day-after-killing-hezbollah-military-chief-idf-carries-out-wave-of-strikes-in-east-lebanon",
+   "title": "Day after killing Hezbollah military chief, IDF carries out wave of strikes in east Lebanon",
+   "title_key": "fd257556ffd0582b",
+   "source": "",
+   "first_seen": "2026-12-28"
+  },
+  {
+   "url": "https://pbs.org/newshour/world/eisenkot-vows-a-firm-hand-after-violent-anti-government-protests-and-other-middle-east-news",
+   "title": "Israel's Eisenkot vows 'firm hand' after violent anti-government protests",
+   "title_key": "d8ca0ab5edbf1c16",
+   "source": "",
+   "first_seen": "2026-12-28"
+  },
+  {
+   "url": "https://nbcnews.com/world/israel/israel-kills-hezbollah-commander-lebanon-eisenkot-protests-netanyahu-rcna616570",
+   "title": "Day after killing Hezbollah military chief, IDF carries out wave of strikes in east Lebanon",
+   "title_key": "fd257556ffd0582b",
+   "source": "",
+   "first_seen": "2026-12-28"
+  },
+  {
+   "url": "https://jpost.com/israel-news/politics-and-diplomacy/article-919504",
+   "title": "Yair Lapid, Kushnir meet to discuss combatting antisemitism, working with Diaspora",
+   "title_key": "47978c71092340c4",
+   "source": "",
+   "first_seen": "2026-12-28"
+  },
+  {
+   "url": "https://jpost.com/diaspora/antisemitism/article-919483",
+   "title": "Uruguay's Jewish community faces rising antisemitism, political disputes over IHRA definition",
+   "title_key": "a3c78ba11841c183",
+   "source": "",
+   "first_seen": "2026-12-28"
+  },
+  {
+   "url": "https://jns.org/news/israel-news/israeli-cabinet-to-discuss-social-polarization-implications-for-national-security",
+   "title": "At National Security Council meeting, Eisenkot orders team of ministers to tackle violence and incitement",
+   "title_key": "6b3872e9f168dda0",
+   "source": "",
+   "first_seen": "2026-12-28"
+  },
+  {
+   "url": "https://jns.org/news/israel-news/israel-extends-permission-for-citizens-to-travel-on-foreign-passports-through-2027",
+   "title": "Israel extends permission for citizens to travel on foreign passports through 2027",
+   "title_key": "1d478a9b74aa7419",
+   "source": "",
+   "first_seen": "2026-12-28"
+  },
+  {
+   "url": "https://jns.org/news/israel-news/idf-to-reduce-forces-in-command-overseeing-judea-and-samaria-military-official-tells-jns",
+   "title": "IDF to reduce forces in command overseeing Judea and Samaria, military official tells JNS",
+   "title_key": "cb84d9cb2f251e10",
+   "source": "",
+   "first_seen": "2026-12-28"
+  },
+  {
+   "url": "https://jns.org/news/israel-news/idf-strikes-hezbollah-weapons-production-and-storage-sites-in-lebanon",
+   "title": "Day after killing Hezbollah military chief, IDF carries out wave of strikes in east Lebanon",
+   "title_key": "fd257556ffd0582b",
+   "source": "",
+   "first_seen": "2026-12-28"
+  },
+  {
+   "url": "https://jns.org/news/israel-news/avigayil-and-ariel-top-israels-jewish-baby-name-rankings-in-2026",
+   "title": "Avigayil and Ariel top Israel's Jewish baby name rankings in 2026",
+   "title_key": "494f82af5098a0d8",
+   "source": "",
+   "first_seen": "2026-12-28"
+  },
+  {
+   "url": "https://japantoday.com/category/world/israeli-strikes-in-gaza-kill-nine-including-child-hamas-says-official-killed",
+   "title": "Israeli strikes in Gaza kill nine, including child; Hamas says official killed",
+   "title_key": "c241a98946f17e49",
+   "source": "",
+   "first_seen": "2026-12-28"
+  },
+  {
+   "url": "https://israelhayom.com/2026/12/27/idf-strikes-hezbollah-targets-in-lebanon-eisenkot-vows-to-continue-thwarting-threats",
+   "title": "Day after killing Hezbollah military chief, IDF carries out wave of strikes in east Lebanon",
+   "title_key": "fd257556ffd0582b",
+   "source": "",
+   "first_seen": "2026-12-28"
+  },
+  {
+   "url": "https://haaretz.com/opinion/2026-12-27/ty-article-opinion/.premium/the-setting-might-look-swiss-but-the-settler-rioters-are-pure-israeli/000001a2-b806-da91-afeb-f89fbaa80000",
+   "title": "The setting might look Swiss, but the settler rioters are pure Israeli",
+   "title_key": "47b7029ee5747da0",
+   "source": "",
+   "first_seen": "2026-12-28"
+  },
+  {
+   "url": "https://haaretz.com/middle-east-news/2026-12-27/ty-article/turkey-reportedly-moves-hamas-leader-to-secure-site-over-assassination-fears/000001a2-b631-df19-ade3-f63d52790000",
+   "title": "Turkey reportedly moves Hamas leader to secure site over assassination fears",
+   "title_key": "a4768ff0a13ab566",
+   "source": "",
+   "first_seen": "2026-12-28"
+  },
+  {
+   "url": "https://haaretz.com/israel-news/israel-security/2026-12-27/ty-article/.premium/israel-says-it-killed-head-of-hamas-west-bank-headquarters-in-gaza-strike/000001a2-b45b-da8c-a9e3-feffbf7b0000",
+   "title": "Israeli strikes in Gaza kill nine, including child; Hamas says official killed",
+   "title_key": "c241a98946f17e49",
+   "source": "",
+   "first_seen": "2026-12-28"
+  },
   {
    "url": "https://wtop.com/national/2026/12/israeli-leader-warns-against-immediate-threat-as-latest-anti-government-protest-begins",
    "title": "Israel's latest anti-government protest turns violent as new leader warns against incitement",
@@ -3095,69 +3242,6 @@
    "title_key": "394c79214285847b",
    "source": "",
    "first_seen": "2026-10-29"
-  },
-  {
-   "url": "https://npr.org/2026/10/27/nx-s1-6019381/israel-elections",
-   "title": "Turnout of 77.7% is highest since 1999",
-   "title_key": "c78d1d3391bdcc0b",
-   "source": "",
-   "first_seen": "2026-10-28"
-  },
-  {
-   "url": "https://nbcnews.com/world/israel/live-blog/israel-election-live-updates-netanyahu-eisenkot-voters-war-iran-gaza-rcna604979",
-   "title": "Exit polls after 27 October vote show no clear winner",
-   "title_key": "e8bfe82a7b8028ae",
-   "source": "",
-   "first_seen": "2026-10-28"
-  },
-  {
-   "url": "https://local21news.com/news/local/8-years-after-tree-of-life-shooting-rabbi-says-synagogue-security-remains-a-reality-pittsburgh-conflict-antisemitism",
-   "title": "Eighth anniversary of the Pittsburgh Tree of Life shooting",
-   "title_key": "4d5f9e7641eee752",
-   "source": "",
-   "first_seen": "2026-10-28"
-  },
-  {
-   "url": "https://jpost.com/middle-east/iran-news/2026-10-26/live-updates-912856",
-   "title": "IDF says it killed four militants in Gaza operation",
-   "title_key": "4176d4d61944c6bb",
-   "source": "",
-   "first_seen": "2026-10-28"
-  },
-  {
-   "url": "https://jpost.com/israel-news/defense-news/article-913039",
-   "title": "Hebron displacement rises as residents protest on election day",
-   "title_key": "643fee097099a342",
-   "source": "",
-   "first_seen": "2026-10-28"
-  },
-  {
-   "url": "https://jpost.com/israel-election-2026/article-913031",
-   "title": "Diaspora Jews voice anxiety over election fallout",
-   "title_key": "865ef4bf9be54c5a",
-   "source": "",
-   "first_seen": "2026-10-28"
-  },
-  {
-   "url": "https://jns.org/live/breaking-news",
-   "title": "Arrest over West Hempstead synagogue arson attempt",
-   "title_key": "c5f59fa8f3575a7c",
-   "source": "",
-   "first_seen": "2026-10-28"
-  },
-  {
-   "url": "https://ejewishphilanthropy.com/your-daily-phil-diaspora-leaders-go-all-in-on-israel-regardless-of-election-results",
-   "title": "Progressive Diaspora leaders reaffirm ties with Israel whatever the result",
-   "title_key": "874614de34bd6d7f",
-   "source": "",
-   "first_seen": "2026-10-28"
-  },
-  {
-   "url": "https://cbsnews.com/live-updates/iran-war-trump-us-diplomacy-oil-prices-strait-of-hormuz",
-   "title": "Katz urges voters to back finishing the Iran campaign; Netanyahu denies plan to remove army chief",
-   "title_key": "5a6be139955cc42e",
-   "source": "",
-   "first_seen": "2026-10-28"
   }
  ]
 }
