@@ -1,7 +1,105 @@
 {
  "version": 1,
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "items": [
+  {
+   "url": "https://yahoo.com/news/us/articles/jersey-township-accused-antisemitism-threatened-120028678.html",
+   "title": "New Jersey Township Accused of Antisemitism, Threatened With Lawsuit After Blocking Synagogue Opening",
+   "title_key": "de584bd868a1d24b",
+   "source": "",
+   "first_seen": "2027-01-01"
+  },
+  {
+   "url": "https://timesofisrael.com/liveblog_entry/netanyahu-i-told-trump-his-impression-of-sharaa-completely-mistaken-rejected-us-call-to-withdraw-from-syria",
+   "title": "Netanyahu: I told Trump his impression of Sharaa 'completely mistaken,' rejected US call to withdraw from Syria",
+   "title_key": "d6dbb70065a978e1",
+   "source": "",
+   "first_seen": "2027-01-01"
+  },
+  {
+   "url": "https://timesofisrael.com/liveblog_entry/keep-fighting-netanyahu-calls-for-another-saturday-night-anti-government-protest",
+   "title": "'Keep fighting': Netanyahu calls for another Saturday night anti-government protest",
+   "title_key": "6e2fa9bc33654cbb",
+   "source": "",
+   "first_seen": "2027-01-01"
+  },
+  {
+   "url": "https://timesofisrael.com/liveblog_entry/israels-population-grows-to-10-37-million-in-2026-as-migration-deficit-narrows-sharply",
+   "title": "Israel's population grows to 10.37 million in 2026 as migration deficit narrows sharply",
+   "title_key": "a5d547caeffdd703",
+   "source": "",
+   "first_seen": "2027-01-01"
+  },
+  {
+   "url": "https://timesofisrael.com/liveblog_entry/israelis-ring-in-2027-pulling-curtains-on-year-that-saw-iran-war-and-establishment-of-new-govt",
+   "title": "Israelis ring in 2027, pulling curtains on year that saw Iran war and establishment of new gov't",
+   "title_key": "e771602eeeb6a8bb",
+   "source": "",
+   "first_seen": "2027-01-01"
+  },
+  {
+   "url": "https://timesofisrael.com/liveblog-december-31-2026",
+   "title": "Trump says he was briefed on Israeli intel that Cuban drones could target Mar-a-Lago",
+   "title_key": "70b247903bd6b5cf",
+   "source": "",
+   "first_seen": "2027-01-01"
+  },
+  {
+   "url": "https://jta.org/2026/12/31/ny/agalot-beauty-shops-come-under-further-investigation",
+   "title": "'Agalot' beauty shops come under further investigation",
+   "title_key": "4aef134c67e7246e",
+   "source": "",
+   "first_seen": "2027-01-01"
+  },
+  {
+   "url": "https://jta.org/2026/12/31/israel/israels-population-reaches-10-37-million-ahead-of-2027",
+   "title": "Israel's population grows to 10.37 million in 2026 as migration deficit narrows sharply",
+   "title_key": "a5d547caeffdd703",
+   "source": "",
+   "first_seen": "2027-01-01"
+  },
+  {
+   "url": "https://israelhayom.com/2026/12/31/maya-ginsburg-final-olah-2026-aliyah",
+   "title": "Final Olah of 2026 lands in Israel from New York with dog",
+   "title_key": "523d47f5072f9f95",
+   "source": "",
+   "first_seen": "2027-01-01"
+  },
+  {
+   "url": "https://israelhayom.com/2026/12/31/israel-fears-iran-will-strike-first-diplomatic-security-cabinet",
+   "title": "Israel's Security Cabinet Convenes as Iran Vows 'Unlimited' Response to Any Attack",
+   "title_key": "8dfaf3fe18c72e30",
+   "source": "",
+   "first_seen": "2027-01-01"
+  },
+  {
+   "url": "https://israelhayom.com/",
+   "title": "Bank of Israel Governor Amir Yaron announces resignation",
+   "title_key": "26ae4ed02d789d93",
+   "source": "",
+   "first_seen": "2027-01-01"
+  },
+  {
+   "url": "https://haaretz.com/us-news/2026-12-31/ty-article/israels-cabinet-meets-as-iran-vows-unlimited-response-to-any-strike/000001a2-cd52-d295-a7ef-dfdba2b60000",
+   "title": "Israel's Security Cabinet Convenes as Iran Vows 'Unlimited' Response to Any Attack",
+   "title_key": "8dfaf3fe18c72e30",
+   "source": "",
+   "first_seen": "2027-01-01"
+  },
+  {
+   "url": "https://haaretz.com/israel-news/2026-12-31/ty-article/.premium/israeli-broadcasters-summoned-to-emergency-hearing-over-anti-arab-incitement/000001a2-cb65-dc56-a5ef-df7517730000",
+   "title": "Israel Summons TV and Radio Stations to Emergency Hearing Amid Anti-Arab Incitement Complaints",
+   "title_key": "e28989bb210381d8",
+   "source": "",
+   "first_seen": "2027-01-01"
+  },
+  {
+   "url": "https://barlekhatoday.com/en/news/bn-20261231-29077",
+   "title": "Iran says Israel assassinated two scientists killed in truck explosion",
+   "title_key": "2d7e19b43c17083d",
+   "source": "",
+   "first_seen": "2027-01-01"
+  },
   {
    "url": "https://timesofisrael.com/police-ask-to-open-132-cases-of-incitement-to-violence-racism-amid-protests-reports",
    "title": "Police ask to open 132 cases of incitement to violence, racism amid protests - reports",
@@ -3417,34 +3515,6 @@
    "title_key": "ed14c45378c3057e",
    "source": "",
    "first_seen": "2026-11-02"
-  },
-  {
-   "url": "https://middleeasteye.net/live-blog/live-blog-update/israeli-settlers-attack-olive-harvesters-build-new-outpost-hebron-siege",
-   "title": "Settlers reported to attack olive harvesters near Hebron as lockdown continues",
-   "title_key": "315433329b8d8e1d",
-   "source": "",
-   "first_seen": "2026-11-01"
-  },
-  {
-   "url": "https://jpost.com/tags/hamas-ceasefire",
-   "title": "IDF says it struck Hamas members in Gaza, citing ceasefire violations",
-   "title_key": "3ffa35969294d884",
-   "source": "",
-   "first_seen": "2026-11-01"
-  },
-  {
-   "url": "https://jpost.com/israel-election-2026/article-913414",
-   "title": "Joint List says it will stay out of any government but will not block one",
-   "title_key": "ccb16bcb15589755",
-   "source": "",
-   "first_seen": "2026-11-01"
-  },
-  {
-   "url": "https://jpost.com/israel-election-2026/article-913122",
-   "title": "Opposition and Netanyahu bloc positions after the 53–48 result",
-   "title_key": "67b10df4e64f3ae2",
-   "source": "",
-   "first_seen": "2026-11-01"
   }
  ]
 }
